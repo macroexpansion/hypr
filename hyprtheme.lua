@@ -13,7 +13,7 @@ return {
 		bottom = 10,
 		left = 10,
 	},
-	gaps_ws = -20,
+	-- gaps_ws = 0,
 	rounding = 8,
 
 	groupbar_font_family = "Iosevka",

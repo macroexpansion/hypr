@@ -36,7 +36,7 @@ hl.config({
 		gaps_in = theme.gaps_in,
 		gaps_out = theme.gaps_out,
 		-- NOTE: gaps_workspaces now has a minimum of 0; the old -20 will be clamped.
-		gaps_workspaces = theme.gaps_ws,
+		-- gaps_workspaces = theme.gaps_ws,
 		resize_on_border = true,
 		layout = "master",
 
@@ -166,15 +166,15 @@ hl.window_rule({
 	match = { class = "davinci-resolve" },
 	opacity = "1.0 override 1.0 override",
 })
--- hl.window_rule({
--- 	name = "centered-steam-games",
--- 	match = { class = "^(steam_app_.*|dota2.*)$" },
--- 	float = true,
--- 	center = true,
--- 	-- size = "75% override 75% override",
--- 	-- suppress_event = "fullscreen",
--- 	opacity = "1.0 override 1.0 override",
--- })
+hl.window_rule({
+	name = "centered-steam-games",
+	match = { class = "^(steam_app_.*)$" },
+	float = true,
+	center = true,
+	-- size = "75% override 75% override",
+	-- suppress_event = "fullscreen",
+	opacity = "1.0 override 1.0 override",
+})
 hl.window_rule({
 	name = "centered-dota2",
 	match = { class = "dota2" },
