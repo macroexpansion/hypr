@@ -138,6 +138,10 @@ hl.config({
 		use_cpu_buffer = false,
 	},
 
+	render = {
+		cm_auto_hdr = 0,
+	},
+
 	debug = {
 		disable_logs = false,
 	},
