@@ -243,7 +243,7 @@ hl.bind("SUPER + P", hl.dsp.exec_cmd(colorpicker))
 hl.bind("CTRL + ALT + L", hl.dsp.exec_cmd("hyprlock"))
 
 -- Screenshots
-hl.bind("Print", hl.dsp.exec_cmd(screenshot .. " --now"))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(screenshot .. " --now"))
 hl.bind("ALT + Print", hl.dsp.exec_cmd(screenshot .. " --in5"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd(screenshot .. " --in10"))
 hl.bind("CTRL + Print", hl.dsp.exec_cmd(screenshot .. " --win"))
